@@ -13,4 +13,4 @@ Commands: `pnpm install`, `pnpm dev`, `pnpm build` (also validates the CSS colou
 
 - **GTK theme:** [`themes/gtk`](themes/gtk/README.md) ships Tinta as a GTK 2/3/4 theme for the desktop.
 
-See [AGENTS.md](AGENTS.md) and the [src index](src/README.md).
+See [AGENTS.md](AGENTS.md), the [src index](src/README.md), and the [workflow index](.github/workflows/README.md).
